@@ -1,0 +1,80 @@
+ 
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOMYCODE | Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">GOMYCODE</span></h1>
+            <ul class="nav-links"> 
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="formation.html">A propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>  
+
+        </nav>
+    </header>
+    
+    <section id="accueil" class="hero">
+        <div class="hero-text">
+            <h2>Bienvenue chez GOMYCODE</h2>
+            <p>Gomycode est une école de formation <strong>100% pratique</strong> dans les métiers du digital.</p>
+            <a href="#formations" class="btn">Découvrir nos formations</a>
+        </div>
+        <br>
+        <br>
+        <img src="images/gomycode.png" alt="GOMYCODE Logo">
+    </section> 
+
+    <section id="formations" class="formations">
+        <h2>Nos Formations</h2>
+        <div class="cards">
+            <a href="developpement-web.html" class="card-link">
+                <div class="card">
+                    <h3>Développement Web</h3>
+                    <p>HTML, CSS, JavaScript.</p>
+                </div>
+            </a>
+            <a href="data-ia.html" class="card-link">
+                <div class="card">
+                    <h3>Data & IA</h3>
+                    <p>Python, Data Science, Machine Learning.</p>
+                </div>
+            </a>
+            <a href="aws-cloud.html" class="card-link">
+                <div class="card">
+                    <h3>Aws Cloud</h3>
+                    <p>Amazon Web Services, Cloud Computing, DevOps And Cybersecurity.</p>
+                </div>
+            </a>
+            <a href="marketing-design.html" class="card-link">
+                <div class="card">
+                    <h3>Marketing Design</h3>
+                    <p>Branding, Graphic Design, Digital Marketing.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contactez-Nous</h2>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Votre Nom" required>
+            <input type="email" name="email" placeholder="Votre Email" required>
+            <textarea name="message" placeholder="Votre Message" required></textarea>
+            <button type="submit" class="btn">Envoyer</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 GOMYCODE. Tous droits réservés.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

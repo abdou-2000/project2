@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | GOMYCODE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">GOMYCODE</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="formation.html">A propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-page">
+        <div class="contact-container">
+            <div class="contact-header">
+                <h1>Inscrivez-vous à GOMYCODE</h1>
+                <p class="subtitle">Remplissez ce formulaire et commencez votre parcours dans le digital</p>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form id="inscription-form" class="inscription-form">
+                    <!-- Informations personnelles -->
+                    <div class="form-section">
+                        <h2 class="section-title">Informations personnelles <span class="required">*</span></h2>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="prenom">Prénom</label>
+                                <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="nom">Nom</label>
+                                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="telephone">Téléphone</label>
+                                <input type="tel" id="telephone" name="telephone" placeholder="+216 XX XXX XXX" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="votre.email@exemple.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ville">Ville de résidence</label>
+                            <input type="text" id="ville" name="ville" placeholder="Votre ville" required>
+                        </div>
+                    </div>
+
+                    <!-- Formation -->
+                    <div class="form-section">
+                        <h2 class="section-title">Formation à GOMYCODE <span class="required">*</span></h2>
+                        
+                        <div class="form-group">
+                            <label for="formation">Choisissez votre formation</label>
+                            <select id="formation" name="formation" required>
+                                <option value="">-- Sélectionnez une formation --</option>
+                                <option value="marketing-digital">Marketing Digital</option>
+                                <option value="design">Design</option>
+                                <option value="developpement-web">Développement Web</option>
+                                <option value="software-developer">Software Developer</option>
+                                <option value="bureautique">Bureautique</option>
+                                <option value="data-ia">Data & IA</option>
+                                <option value="aws-cloud">AWS Cloud</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Motivation -->
+                    <div class="form-section">
+                        <h2 class="section-title">Motivation <span class="required">*</span></h2>
+                        
+                        <div class="form-group">
+                            <label for="motivation">Parlez-nous de votre motivation</label>
+                            <textarea id="motivation" name="motivation" rows="6" placeholder="Pourquoi souhaitez-vous rejoindre GOMYCODE ? Quels sont vos objectifs ?" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-submit">
+                            <span>Envoyer ma candidature</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 GOMYCODE. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
